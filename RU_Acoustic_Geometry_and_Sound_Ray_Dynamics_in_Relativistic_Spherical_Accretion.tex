@@ -69,11 +69,11 @@
 
             Анализ опирается на следующие допущения: (i) стационарность и сферическая симметрия фона; (ii) модель совершенной жидкости с политропным уравнением состояния; (iii) отсутствие вращения и самогравитации аккрецирующего вещества; (iv) приближение геометрической оптики для линейных возмущений. При этих условиях линейные акустические возмущения распространяются на эффективной лоренцевой геометрии~\cite{BilicN_RelativisticAcousticGeometry_1999, VisserM_AcousticBlackHolesHorizonsErgospheresAndHawkingRadiation_1998, BarceloC_LiberatiS_VisserM_AnalogueGravity_2011}. Контравариантное и ковариантное ядра акустической метрики имеют вид
             \begin{equation}
-                \mathcal{G}^{\mu\nu} = \Omega^{2}\,\eta^{\mu\nu} , \qquad \eta^{\mu\nu} = g^{\mu\nu} + \alpha\, u^{\mu} u^{\nu} , \qquad \alpha = 1 - a^{-2} ,
+                \mathcal{G}^{\mu\nu} = a\,\Omega^{-2}\,\eta^{\mu\nu} , \qquad \eta^{\mu\nu} = g^{\mu\nu} + \alpha\, u^{\mu} u^{\nu} , \qquad \alpha = 1 - a^{-2} ,
                 \label{eq:acoustic-metric-tensor}
             \end{equation}
             \begin{equation}
-                \mathcal{G}_{\mu\nu} = \Omega^{-2}\,\eta_{\mu\nu} , \qquad \eta_{\mu\nu} = g_{\mu\nu} - \beta\, u_{\mu} u_{\nu} , \qquad \beta = a^{2} - 1 .
+                \mathcal{G}_{\mu\nu} = a^{-1}\,\Omega^{2}\,\eta_{\mu\nu} , \qquad \eta_{\mu\nu} = g_{\mu\nu} - \beta\, u_{\mu} u_{\nu} , \qquad \beta = a^{2} - 1 .
                 \label{eq:covariant-acoustic-metric-tensor}
             \end{equation}
             Высокочастотные звуковые лучи представляют собой нулевые геодезические $\mathcal{G}_{\mu\nu}$.
@@ -147,7 +147,7 @@
                 \end{pmatrix} .
                 \label{eq:eta-covariant-matrix}
             \end{equation}
-            Полная ковариантная акустическая метрика есть $\mathcal{G}_{\mu\nu}=\Omega^{-2}\eta_{\mu\nu}$. Соответствующее контравариантное ядро имеет вид
+            Полная ковариантная акустическая метрика есть $\mathcal{G}_{\mu\nu}=a^{-1}\Omega^{2}\eta_{\mu\nu}$. Соответствующее контравариантное ядро имеет вид
             \begin{equation}
                 \eta^{\mu\nu} =
                 \begin{pmatrix}
@@ -490,7 +490,7 @@
         \subsection{Формальная площадь горизонта и термодинамические пределы}\label{subsec:thermodynamic-limits}
             Формальная площадь в эффективной геометрии также может быть приписана горизонту. Угловая часть $\mathcal{G}_{\mu\nu}$, индуцированная на сфере $r=r_{\mathrm{a}}$, даёт
             \begin{equation}
-                \mathcal{A}_{\mathrm{a}} = \oint\sqrt{\mathcal{G}_{\theta\theta}\mathcal{G}_{\phi\phi}}\,\mathrm{d}\theta\,\mathrm{d}\phi = \frac{4\pi r^{2}_{\mathrm{a}}}{\Omega^{2}(r_{\mathrm{a}})} ,
+                \mathcal{A}_{\mathrm{a}} = \oint\sqrt{\mathcal{G}_{\theta\theta}\mathcal{G}_{\phi\phi}}\,\mathrm{d}\theta\,\mathrm{d}\phi = 4\pi r^{2}_{\mathrm{a}}\, a^{-1}(r_{\mathrm{a}})\,\Omega^{2}(r_{\mathrm{a}}) ,
                 \label{eq:acoustic-horizon-area}
             \end{equation}
             что является естественным конформным обобщением классической формулы площади горизонта~\cite{ShapiroSL_TeukolskySA_BlackHolesWhiteDwarfsAndNeutronStarsThePhysicsOfCompactObjects_2004}. По аналогии может быть записана «энтропия» Бекенштейна--Хокинга $S_{\mathrm{a}}\propto\mathcal{A}_{\mathrm{a}}$, но эта аналогия должна быть строго ограничена. Температура~\eqref{eq:hawking-temperature} физически надёжна: она следует из кинематики волнового уравнения на эффективной метрике и не требует динамических уравнений для самой $\mathcal{G}_{\mu\nu}$. Напротив, $\mathcal{A}_{\mathrm{a}}$ и любое соотношение Клаузиуса $\delta Q=T_{\mathrm{H}}\delta S_{\mathrm{a}}$ не имеют здесь фундаментального статуса, поскольку $\mathcal{G}_{\mu\nu}$ не подчиняется уравнениям Эйнштейна, а $\mathcal{A}_{\mathrm{a}}$ не обязана быть монотонной. Таким образом, акустический горизонт воспроизводит \emph{излучение} Хокинга как кинематический эффект, но не полную термодинамику чёрных дыр.
